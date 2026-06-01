@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.9);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    max-width: 900px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #00ff88;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    text-shadow: 0 0 10px #00ff88;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: rgba(0, 255, 136, 0.1);
+    border-radius: 10px;
+    border: 2px solid #00ff88;
+}
+
+.player-score,
+.computer-score,
+.game-status {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.player-score span:last-child,
+.computer-score span:last-child {
+    font-size: 3em;
+    font-weight: bold;
+    color: #00ff88;
+    text-shadow: 0 0 10px #00ff88;
+}
+
+.player-score span:first-child,
+.computer-score span:first-child {
+    font-size: 1.2em;
+    color: #ffffff;
+}
+
+.game-status {
+    color: #ffd700;
+    font-size: 1.1em;
+    text-shadow: 0 0 5px #ffd700;
+}
+
+.game-board {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    border: 3px solid #00ff88;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+}
+
+canvas {
+    background: #000000;
+    display: block;
+}
+
+.controls {
+    text-align: center;
+    color: #ffffff;
+    background: rgba(0, 255, 136, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #00ff88;
+}
+
+.controls p {
+    margin-bottom: 10px;
+    color: #00ff88;
+}
+
+.controls ul {
+    list-style: none;
+    font-size: 0.9em;
+}
+
+.controls li {
+    margin: 5px 0;
+    color: #cccccc;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    canvas {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .scoreboard {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
